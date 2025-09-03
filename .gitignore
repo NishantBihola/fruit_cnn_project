@@ -1,3 +1,15 @@
-__pycache__/
-.ipynb_checkpoints/
+# Ignore Python virtual environments
+.venv/
+venv/
+
+# Ignore dataset
 data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore model checkpoints
+*.h5
+*.ckpt
